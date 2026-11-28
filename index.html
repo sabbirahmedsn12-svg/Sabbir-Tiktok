@@ -4,49 +4,42 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sabbir Safe TikTok</title>
 <style>
-body{background:#000;color:#fff;font-family:sans-serif;margin:0}
-.header{position:sticky;top:0;background:#000;text-align:center;padding:12px;font-weight:bold;font-size:19px;z-index:10;border-bottom:1px solid #333}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;color:#fff;font-family:sans-serif}
+.header{position:fixed;top:0;width:100%;text-align:center;padding:12px;z-index:20;background:linear-gradient(#000,transparent);font-weight:bold}
 .header span{color:#fe2c55}
-.feed{padding:10px}
-.card{background:#111;border-radius:15px;margin-bottom:20px;overflow:hidden;border:1px solid #333}
-.info{padding:12px}
-.info b{font-size:15px}
-.info p{font-size:13px;color:#ddd}
-.btn{display:block;background:#fe2c55;color:#fff;text-align:center;padding:12px;text-decoration:none;font-weight:bold;border-radius:10px;margin:10px}
-.tiktok-embed{margin:0 !important; max-width:100% !important; min-width:100% !important; background:#000}
+.feed{height:100vh;overflow-y:scroll;scroll-snap-type:y mandatory}
+.card{height:100vh;scroll-snap-align:start;position:relative;background:#000}
+.card video{width:100%;height:100%;object-fit:cover}
+.info{position:absolute;bottom:80px;left:12px;right:70px;z-index:5}
+.side{position:absolute;right:10px;bottom:100px;display:flex;flex-direction:column;gap:15px;z-index:5}
+.circle{width:50px;height:50px;background:rgba(0,0,0,0.6);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;border:2px solid #fff}
+.bottom{position:fixed;bottom:0;width:100%;display:flex;justify-content:space-around;background:#000;padding:12px;border-top:1px solid #333;z-index:20;font-size:12px}
 </style>
 </head>
 <body>
-
 <div class="header">Sabbir <span>Safe TikTok</span> 🕌</div>
+
 <div class="feed">
+  <div class="card">
+    <video src="video1.mp4" controls loop playsinline></video>
+    <div class="info"><b>@sabbir_safe</b><p>ভিডিও ১ - কোরআন তেলাওয়াত ❤️</p></div>
+    <div class="side"><div class="circle">❤️</div><div class="circle">↗️</div></div>
+  </div>
 
-<div class="card">
-<blockquote class="tiktok-embed" cite="https://vt.tiktok.com/ZSsUU18co/" data-video-id="ZSsUU18co"><section></section></blockquote>
-<div class="info"><b>ভিডিও ১</b><p>কোরআন / ওয়াজ ❤️</p><a class="btn" href="https://vt.tiktok.com/ZSsUU18co/" target="_blank">▶️ ভিডিও চালাও</a></div>
+  <div class="card">
+    <video src="video2.mp4" controls loop playsinline></video>
+    <div class="info"><b>@sabbir_safe</b><p>ভিডিও ২ - ওয়াজ</p></div>
+    <div class="side"><div class="circle">❤️</div><div class="circle">↗️</div></div>
+  </div>
+
+  <div class="card">
+    <video src="video3.mp4" controls loop playsinline></video>
+    <div class="info"><b>@sabbir_safe</b><p>ভিডিও ৩</p></div>
+    <div class="side"><div class="circle">❤️</div><div class="circle">↗️</div></div>
+  </div>
 </div>
 
-<div class="card">
-<blockquote class="tiktok-embed" cite="https://vt.tiktok.com/ZSsUUjYrd/" data-video-id="ZSsUUjYrd"><section></section></blockquote>
-<div class="info"><b>ভিডিও ২</b><p>মন শান্তি হয়ে যাবে</p><a class="btn" href="https://vt.tiktok.com/ZSsUUjYrd/" target="_blank">▶️ ভিডিও চালাও</a></div>
-</div>
-
-<div class="card">
-<blockquote class="tiktok-embed" cite="https://vt.tiktok.com/ZSsUUNUve/" data-video-id="ZSsUUNUve"><section></section></blockquote>
-<div class="info"><b>ভিডিও ৩</b><a class="btn" href="https://vt.tiktok.com/ZSsUUNUve/" target="_blank">▶️ ভিডিও চালাও</a></div>
-</div>
-
-<div class="card">
-<blockquote class="tiktok-embed" cite="https://vt.tiktok.com/ZSsUULpcv/" data-video-id="ZSsUULpcv"><section></section></blockquote>
-<div class="info"><b>ভিডিও ৪</b><a class="btn" href="https://vt.tiktok.com/ZSsUULpcv/" target="_blank">▶️ ভিডিও চালাও</a></div>
-</div>
-
-<div class="card">
-<blockquote class="tiktok-embed" cite="https://vt.tiktok.com/ZSsUUJeGe/" data-video-id="ZSsUUJeGe"><section></section></blockquote>
-<div class="info"><b>ভিডিও ৫</b><a class="btn" href="https://vt.tiktok.com/ZSsUUJeGe/" target="_blank">▶️ ভিডিও চালাও</a></div>
-</div>
-
-</div>
-<script async src="https://www.tiktok.com/embed.js"></script>
+<div class="bottom"><b>🏠 Home</b><b>🔍 Search</b><b style="color:#fe2c55">➕</b><b>👤 Me</b></div>
 </body>
 </html>
