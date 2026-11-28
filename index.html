@@ -1,60 +1,52 @@
 <!DOCTYPE html>
 <html>
 <head>
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sabbir Safe TikTok</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{background:#000;color:#fff;font-family:sans-serif;overflow:hidden}
-.header{position:fixed;top:0;width:100%;text-align:center;padding:12px;z-index:20;background:linear-gradient(#000,transparent);font-weight:bold;font-size:18px}
+body{background:#000;color:#fff;font-family:sans-serif;margin:0}
+.header{position:sticky;top:0;background:#000;text-align:center;padding:12px;font-weight:bold;font-size:19px;z-index:10;border-bottom:1px solid #333}
 .header span{color:#fe2c55}
-.feed{height:100vh;overflow-y:scroll;scroll-snap-type:y mandatory}
-.card{height:100vh;scroll-snap-align:start;position:relative;display:flex;align-items:center;justify-content:center;background:#111}
-.card iframe{width:100%;height:100%;border:0;background:#000}
-.info{position:absolute;bottom:25px;left:12px;right:75px;z-index:5}
-.info b{font-size:16px}
-.info p{font-size:13px;color:#ddd;margin-top:4px}
-.side{position:absolute;right:10px;bottom:100px;display:flex;flex-direction:column;gap:16px;z-index:5;text-align:center}
-.circle{width:50px;height:50px;background:rgba(0,0,0,0.6);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;border:2px solid #fff;cursor:pointer}
-.circle.liked{background:#fe2c55}
-.open-btn{display:inline-block;margin-top:8px;background:#fe2c55;color:#fff;padding:6px 12px;border-radius:20px;font-size:12px;text-decoration:none}
-.bottom{position:fixed;bottom:0;width:100%;display:flex;justify-content:space-around;background:#000;padding:12px;border-top:1px solid #333;z-index:20;font-size:12px}
+.feed{padding:10px}
+.card{background:#111;border-radius:15px;margin-bottom:20px;overflow:hidden;border:1px solid #333}
+.info{padding:12px}
+.info b{font-size:15px}
+.info p{font-size:13px;color:#ddd}
+.btn{display:block;background:#fe2c55;color:#fff;text-align:center;padding:12px;text-decoration:none;font-weight:bold;border-radius:10px;margin:10px}
+.tiktok-embed{margin:0 !important; max-width:100% !important; min-width:100% !important; background:#000}
 </style>
 </head>
 <body>
 
 <div class="header">Sabbir <span>Safe TikTok</span> 🕌</div>
-<div class="feed" id="feed"></div>
-<div class="bottom"><b>🏠 Home</b><b>🔍 Search</b><b style="color:#fe2c55;font-size:16px">➕</b><b>👤 Me</b></div>
+<div class="feed">
 
-<script>
-let videos = [
-  {user:"@sabbir_safe_1", caption:"ভিডিও ১ - কোরআন / ওয়াজ ❤️", link:"https://vt.tiktok.com/ZSsUU18co/"},
-  {user:"@sabbir_safe_2", caption:"ভিডিও ২ - মন শান্তি হয়ে যাবে", link:"https://vt.tiktok.com/ZSsUUjYrd/"},
-  {user:"@sabbir_safe_3", caption:"ভিডিও ৩", link:"https://vt.tiktok.com/ZSsUUNUve/"},
-  {user:"@sabbir_safe_4", caption:"ভিডিও ৪", link:"https://vt.tiktok.com/ZSsUULpcv/"},
-  {user:"@sabbir_safe_5", caption:"ভিডিও ৫", link:"https://vt.tiktok.com/ZSsUUJeGe/"},
-  {user:"@sabbir_safe_6", caption:"ভিডিও ৬", link:"https://vt.tiktok.com/ZSsUD3Xed/"},
-  {user:"@sabbir_safe_7", caption:"ভিডিও ৭", link:"https://vt.tiktok.com/ZSsUUe8fJ/"},
-  {user:"@sabbir_safe_8", caption:"ভিডিও ৮", link:"https://vt.tiktok.com/ZSsUDTXrK/"},
-  {user:"@sabbir_safe_9", caption:"ভিডিও ৯", link:"https://vt.tiktok.com/ZSsUDccPb/"},
-  {user:"@sabbir_safe_10", caption:"ভিডিও ১০", link:"https://vt.tiktok.com/ZSsUDokpg/"},
-];
+<div class="card">
+<blockquote class="tiktok-embed" cite="https://vt.tiktok.com/ZSsUU18co/" data-video-id="ZSsUU18co"><section></section></blockquote>
+<div class="info"><b>ভিডিও ১</b><p>কোরআন / ওয়াজ ❤️</p><a class="btn" href="https://vt.tiktok.com/ZSsUU18co/" target="_blank">▶️ ভিডিও চালাও</a></div>
+</div>
 
-let feed = document.getElementById("feed");
-videos.forEach(v=>{
-  let div = document.createElement("div");
-  div.className="card";
-  div.innerHTML = `
-    <iframe src="${v.link}" allowfullscreen allow="autoplay; fullscreen"></iframe>
-    <div class="info"><b>${v.user}</b><p>${v.caption}</p><p style="color:#fe2c55">#Safe #Islam</p><a class="open-btn" href="${v.link}" target="_blank">▶️ ভিডিও চালাও</a></div>
-    <div class="side">
-      <div class="circle" onclick="this.classList.toggle('liked')">❤️</div>
-      <div class="circle">↗️</div>
-    </div>
-  `;
-  feed.appendChild(div);
-});
-</script>
+<div class="card">
+<blockquote class="tiktok-embed" cite="https://vt.tiktok.com/ZSsUUjYrd/" data-video-id="ZSsUUjYrd"><section></section></blockquote>
+<div class="info"><b>ভিডিও ২</b><p>মন শান্তি হয়ে যাবে</p><a class="btn" href="https://vt.tiktok.com/ZSsUUjYrd/" target="_blank">▶️ ভিডিও চালাও</a></div>
+</div>
+
+<div class="card">
+<blockquote class="tiktok-embed" cite="https://vt.tiktok.com/ZSsUUNUve/" data-video-id="ZSsUUNUve"><section></section></blockquote>
+<div class="info"><b>ভিডিও ৩</b><a class="btn" href="https://vt.tiktok.com/ZSsUUNUve/" target="_blank">▶️ ভিডিও চালাও</a></div>
+</div>
+
+<div class="card">
+<blockquote class="tiktok-embed" cite="https://vt.tiktok.com/ZSsUULpcv/" data-video-id="ZSsUULpcv"><section></section></blockquote>
+<div class="info"><b>ভিডিও ৪</b><a class="btn" href="https://vt.tiktok.com/ZSsUULpcv/" target="_blank">▶️ ভিডিও চালাও</a></div>
+</div>
+
+<div class="card">
+<blockquote class="tiktok-embed" cite="https://vt.tiktok.com/ZSsUUJeGe/" data-video-id="ZSsUUJeGe"><section></section></blockquote>
+<div class="info"><b>ভিডিও ৫</b><a class="btn" href="https://vt.tiktok.com/ZSsUUJeGe/" target="_blank">▶️ ভিডিও চালাও</a></div>
+</div>
+
+</div>
+<script async src="https://www.tiktok.com/embed.js"></script>
 </body>
 </html>
