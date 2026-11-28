@@ -10,10 +10,8 @@ body{background:#000;color:#fff;font-family:sans-serif}
 .header span{color:#fe2c55}
 .feed{height:100vh;overflow-y:scroll;scroll-snap-type:y mandatory}
 .card{height:100vh;scroll-snap-align:start;position:relative;background:#000}
-.card video{width:100%;height:100%;object-fit:cover}
+.card video{width:100%;height:100%;object-fit:contain;background:#000}
 .info{position:absolute;bottom:80px;left:12px;right:70px;z-index:5}
-.info b{font-size:16px}
-.info p{font-size:13px;color:#ddd}
 .side{position:absolute;right:10px;bottom:100px;display:flex;flex-direction:column;gap:15px;z-index:5}
 .circle{width:50px;height:50px;background:rgba(0,0,0,0.6);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;border:2px solid #fff}
 .bottom{position:fixed;bottom:0;width:100%;display:flex;justify-content:space-around;background:#000;padding:12px;border-top:1px solid #333;z-index:20;font-size:12px}
@@ -24,12 +22,25 @@ body{background:#000;color:#fff;font-family:sans-serif}
 
 <div class="feed">
   <div class="card">
-    <video src="ac506d4fc8c6290eeb23c199fa9aa05.mp4" controls loop playsinline autoplay muted></video>
+    <video controls loop playsinline preload="auto" poster="">
+      <source src="https://cdn.jsdelivr.net/gh/birahmedsn12-svg/birahmedsn12-svg.github.io@main/ac506d4fc8c6290eeb23c199fa9aa05.mp4" type="video/mp4">
+      <source src="ac506d4fc8c6290eeb23c199fa9aa05.mp4" type="video/mp4">
+      তোমার ব্রাউজারে ভিডিও চলতেছে না
+    </video>
     <div class="info"><b>@sabbir_safe</b><p>ভিডিও ১ - কোরআন তেলাওয়াত ❤️</p><p style="color:#fe2c55">#Safe #Islam</p></div>
     <div class="side"><div class="circle">❤️</div><div class="circle">↗️</div></div>
   </div>
 </div>
 
 <div class="bottom"><b>🏠 Home</b><b>🔍 Search</b><b style="color:#fe2c55">➕</b><b>👤 Me</b></div>
+
+<script>
+// ভিডিওতে ক্লিক করলে চলবো / থামবো - টিকটকের মতো
+document.querySelectorAll('video').forEach(v=>{
+  v.addEventListener('click', ()=>{
+    if(v.paused) v.play(); else v.pause();
+  });
+});
+</script>
 </body>
 </html>
